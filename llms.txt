@@ -1,0 +1,18 @@
+# research-rabbit
+
+MCP server for academic research. Searches ArXiv, Semantic Scholar, OpenAlex, and PubMed in parallel. Returns real papers with real abstracts. Never hallucinate citations.
+
+## Tools
+- search_papers: search multiple academic databases simultaneously
+- summarize_paper: structured summary from abstract (claim, method, evidence, limitations)
+- map_literature: identify consensus, debates, methodological tensions across papers
+- find_gaps: identify what's NOT being studied — where original contributions live
+- build_argument: scaffold a research argument with evidence from real papers
+- format_citation: APA, MLA, Chicago formatting from real paper metadata
+- search_and_summarize: all-in-one research assistant (search + summarize + map + gaps)
+
+## Principles
+- All papers come from real APIs
+- Gaps marked with confidence levels (high/medium/low)
+- Speculative analysis is labeled as such
+- Source URLs always included for verification

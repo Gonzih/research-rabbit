@@ -1,0 +1,37 @@
+{
+  "name": "@gonzih/research-rabbit",
+  "version": "0.1.0",
+  "description": "MCP server for student research — searches ArXiv, Semantic Scholar, OpenAlex, PubMed in parallel, maps literature, finds gaps, builds argument scaffolds",
+  "license": "MIT",
+  "author": "Gonzih",
+  "type": "module",
+  "main": "dist/index.js",
+  "bin": {
+    "research-rabbit": "dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsx src/index.ts",
+    "start": "node dist/index.js",
+    "prepare": "npm run build"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.54.0",
+    "@modelcontextprotocol/sdk": "^1.0.0",
+    "zod": "^3.22.4"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "tsx": "^4.0.0",
+    "typescript": "^5.0.0"
+  },
+  "files": [
+    "dist/",
+    "README.md",
+    "llms.txt",
+    "SKILL.md"
+  ],
+  "engines": {
+    "node": ">=18"
+  }
+}
